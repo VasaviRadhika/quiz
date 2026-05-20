@@ -1,0 +1,129 @@
+.leaderboard-container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 2rem;
+}
+
+.leaderboard-container h1 {
+  color: white;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.leaderboard-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.leaderboard-header {
+  display: grid;
+  grid-template-columns: 80px 2fr 1fr 1fr 1fr;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: #667eea;
+  color: white;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.leaderboard-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.leaderboard-item {
+  display: grid;
+  grid-template-columns: 80px 2fr 1fr 1fr 1fr;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-bottom: 1px solid #e0e0e0;
+  align-items: center;
+  transition: background 0.3s;
+}
+
+.leaderboard-item:hover {
+  background: #f5f7ff;
+}
+
+.leaderboard-item.current-user {
+  background: #fff9e6;
+  border-left: 4px solid #ffd700;
+}
+
+.rank {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.rank-icon {
+  font-size: 2rem;
+}
+
+.rank-icon.gold {
+  color: #ffd700;
+}
+
+.rank-icon.silver {
+  color: #c0c0c0;
+}
+
+.rank-icon.bronze {
+  color: #cd7f32;
+}
+
+.rank-number {
+  color: #666;
+}
+
+.player-name {
+  font-weight: 500;
+  color: #333;
+}
+
+.player-points {
+  font-weight: bold;
+  color: #667eea;
+}
+
+.player-level {
+  color: #666;
+}
+
+.player-streak {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #666;
+}
+
+.streak-fire {
+  font-size: 1.2rem;
+}
+
+.no-leaders {
+  padding: 3rem;
+  text-align: center;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .leaderboard-header,
+  .leaderboard-item {
+    grid-template-columns: 60px 1fr 1fr;
+    font-size: 0.9rem;
+  }
+  
+  .leaderboard-header span:nth-child(4),
+  .leaderboard-header span:nth-child(5),
+  .leaderboard-item > div:nth-child(4),
+  .leaderboard-item > div:nth-child(5) {
+    display: none;
+  }
+}
+
